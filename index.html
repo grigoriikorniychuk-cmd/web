@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Фрида Бургер — Кафе в Новороссийске</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-text">FRIDA</span>
+                <span class="logo-sub">BURGER</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#about">О нас</a></li>
+                <li><a href="#menu">Меню</a></li>
+                <li><a href="#gallery">Галерея</a></li>
+                <li><a href="#contacts">Контакты</a></li>
+            </ul>
+            <a href="tel:+79298260808" class="nav-phone">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+                </svg>
+                +7 (929) 826-08-08
+            </a>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <div class="hero-pattern"></div>
+            <div class="hero-gradient"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span>🌮</span> Новороссийск, набережная
+            </div>
+            <h1 class="hero-title">
+                <span class="title-line">Кафе</span>
+                <span class="title-main">Фрида</span>
+                <span class="title-accent">Бургер</span>
+            </h1>
+            <p class="hero-subtitle">
+                Вдохновлённые искусством Фриды Кало, мы создаём бургеры, 
+                которые станут настоящим шедевром на вашем столе
+            </p>
+            <div class="hero-actions">
+                <a href="#menu" class="btn btn-primary">
+                    <span>Смотреть меню</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </a>
+                <a href="tel:+79298260808" class="btn btn-secondary">
+                    Забронировать столик
+                </a>
+            </div>
+            <div class="hero-features">
+                <div class="feature">
+                    <div class="feature-icon">🍔</div>
+                    <span>Авторские бургеры</span>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">🎨</div>
+                    <span>Уникальный интерьер</span>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">🌊</div>
+                    <span>Вид на набережную</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="hero-img-wrapper">
+                <div class="frida-portrait">
+                    <svg viewBox="0 0 400 500" class="frida-svg">
+                        <!-- Stylized Frida portrait silhouette -->
+                        <defs>
+                            <linearGradient id="fridaGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#C41E3A;stop-opacity:1" />
+                                <stop offset="100%" style="stop-color:#8B0000;stop-opacity:1" />
+                            </linearGradient>
+                            <pattern id="flowers" patternUnits="userSpaceOnUse" width="60" height="60">
+                                <circle cx="15" cy="15" r="8" fill="#FFD700"/>
+                                <circle cx="45" cy="45" r="8" fill="#FF6B6B"/>
+                                <circle cx="45" cy="15" r="6" fill="#FF69B4"/>
+                                <circle cx="15" cy="45" r="6" fill="#FF4500"/>
+                            </pattern>
+                        </defs>
+                        <ellipse cx="200" cy="280" rx="140" ry="180" fill="url(#fridaGrad)"/>
+                        <ellipse cx="200" cy="150" rx="100" ry="120" fill="#2C1810"/>
+                        <rect x="60" y="50" width="280" height="80" fill="url(#flowers)" rx="10"/>
+                        <circle cx="200" cy="200" r="70" fill="#E8C39E"/>
+                        <ellipse cx="175" cy="190" rx="8" ry="5" fill="#2C1810"/>
+                        <ellipse cx="225" cy="190" rx="8" ry="5" fill="#2C1810"/>
+                        <path d="M160 175 Q200 160 240 175" stroke="#2C1810" stroke-width="6" fill="none"/>
+                        <path d="M185 210 Q200 220 215 210" stroke="#C41E3A" stroke-width="4" fill="none"/>
+                    </svg>
+                </div>
+                <div class="floating-elements">
+                    <div class="float-element burger">🍔</div>
+                    <div class="float-element pepper">🌶️</div>
+                    <div class="float-element flower">🌺</div>
+                    <div class="float-element taco">🌮</div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Листайте вниз</span>
+            <div class="scroll-arrow">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 5v14M5 12l7 7 7-7"/>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <span class="section-label">О нашем кафе</span>
+                    <h2 class="section-title">Искусство во<br>всём, что мы делаем</h2>
+                    <p class="about-text">
+                        Кафе «Фрида Бургер» посвящено легендарной мексиканской художнице 
+                        <strong>Фриде Кало</strong>. Интерьер украшен её знаменитыми картинами, 
+                        а во всю стену красуется один из самых известных автопортретов.
+                    </p>
+                    <p class="about-text">
+                        Наше меню тоже тематическое — попробуйте бургеры «Ленин», «Троцкий» 
+                        или фирменный «Фрида». Каждое блюдо — это произведение кулинарного искусства, 
+                        созданное с любовью и вдохновением.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number">20+</span>
+                            <span class="stat-label">Видов бургеров</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">5★</span>
+                            <span class="stat-label">Рейтинг</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">∞</span>
+                            <span class="stat-label">Вкус и атмосфера</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-features">
+                    <div class="feature-card">
+                        <div class="feature-card-icon">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M11 9H9V2H7v7H5V2H3v7c0 2.12 1.66 3.84 3.75 3.97V22h2.5v-9.03C11.34 12.84 13 11.12 13 9V2h-2v7zm5-3v8h2.5v8H21V2c-2.76 0-5 2.24-5 4z"/>
+                            </svg>
+                        </div>
+                        <h3>Бизнес-ланч</h3>
+                        <p>Сытные обеды по доступным ценам каждый будний день</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-card-icon">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18.92 6.01C18.72 5.42 18.16 5 17.5 5h-11c-.66 0-1.21.42-1.42 1.01L3 12v8c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-1h12v1c0 .55.45 1 1 1h1c.55 0 1-.45 1-1v-8l-2.08-5.99zM6.5 16c-.83 0-1.5-.67-1.5-1.5S5.67 13 6.5 13s1.5.67 1.5 1.5S7.33 16 6.5 16zm11 0c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zM5 11l1.5-4.5h11L19 11H5z"/>
+                            </svg>
+                        </div>
+                        <h3>Доставка еды</h3>
+                        <p>Быстрая доставка любимых блюд прямо к вашей двери</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-card-icon">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M2 21h19v-3H2v3zM20 8H3c-.55 0-1 .45-1 1v6c0 .55.45 1 1 1h17c.55 0 1-.45 1-1V9c0-.55-.45-1-1-1zM12 3L2 8h19l-9-5z"/>
+                            </svg>
+                        </div>
+                        <h3>Кофе с собой</h3>
+                        <p>Ароматный кофе для тех, кто всегда в движении</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-card-icon">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M20 4H4c-1.11 0-1.99.89-1.99 2L2 18c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V6c0-1.11-.89-2-2-2zm0 14H4v-6h16v6zm0-10H4V6h16v2z"/>
+                            </svg>
+                        </div>
+                        <h3>Оплата картой</h3>
+                        <p>Принимаем все виды банковских карт и бесконтактную оплату</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu" id="menu">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Наши блюда</span>
+                <h2 class="section-title">Меню</h2>
+                <p class="section-subtitle">Каждое блюдо — маленький шедевр, созданный с любовью</p>
+            </div>
+
+            <div class="menu-categories">
+                <button class="category-btn active" data-category="all">Всё меню</button>
+                <button class="category-btn" data-category="burgers">Бургеры</button>
+                <button class="category-btn" data-category="salads">Салаты</button>
+                <button class="category-btn" data-category="snacks">Закуски</button>
+                <button class="category-btn" data-category="seafood">Морепродукты</button>
+            </div>
+
+            <div class="menu-grid">
+                <!-- Burgers -->
+                <article class="menu-item" data-category="burgers">
+                    <div class="menu-item-image burger-image-1">
+                        <span class="menu-badge">Хит</span>
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Бургер «Фрида»</h3>
+                            <span class="price">490 ₽</span>
+                        </div>
+                        <p>Фирменный бургер с сочной говяжьей котлетой, беконом, сыром чеддер, авокадо и фирменным соусом</p>
+                        <span class="weight">320 г</span>
+                    </div>
+                </article>
+
+                <article class="menu-item" data-category="burgers">
+                    <div class="menu-item-image burger-image-2">
+                        <span class="menu-badge new">New</span>
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Бургер «Ленин»</h3>
+                            <span class="price">450 ₽</span>
+                        </div>
+                        <p>Классический бургер с двойной котлетой, маринованными огурчиками и горчичным соусом</p>
+                        <span class="weight">350 г</span>
+                    </div>
+                </article>
+
+                <article class="menu-item" data-category="burgers">
+                    <div class="menu-item-image burger-image-3"></div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Бургер «Троцкий»</h3>
+                            <span class="price">470 ₽</span>
+                        </div>
+                        <p>Острый бургер с халапеньо, перцем чили, соусом сальса и расплавленным сыром</p>
+                        <span class="weight">300 г</span>
+                    </div>
+                </article>
+
+                <!-- Salads -->
+                <article class="menu-item" data-category="salads">
+                    <div class="menu-item-image salad-image-1"></div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Греческий салат</h3>
+                            <span class="price">380 ₽</span>
+                        </div>
+                        <p>Лёгкий и освежающий салат из сочных овощей, маслин и нежного сыра фета с оливковым маслом</p>
+                        <span class="weight">250 г</span>
+                    </div>
+                </article>
+
+                <article class="menu-item" data-category="salads">
+                    <div class="menu-item-image salad-image-2">
+                        <span class="menu-badge">Популярный</span>
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Цезарь с креветками</h3>
+                            <span class="price">550 ₽</span>
+                        </div>
+                        <p>Классический цезарь с тигровыми креветками, пармезаном, черри и хрустящими сухариками</p>
+                        <span class="weight">200 г</span>
+                    </div>
+                </article>
+
+                <article class="menu-item" data-category="salads">
+                    <div class="menu-item-image salad-image-3"></div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Цезарь с цыплёнком</h3>
+                            <span class="price">450 ₽</span>
+                        </div>
+                        <p>Нежное филе цыплёнка на подушке из романо с соусом цезарь и стружкой пармезана</p>
+                        <span class="weight">200 г</span>
+                    </div>
+                </article>
+
+                <!-- Snacks -->
+                <article class="menu-item" data-category="snacks">
+                    <div class="menu-item-image snack-image-1">
+                        <span class="menu-badge">Для компании</span>
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Пивной сет</h3>
+                            <span class="price">860 ₽</span>
+                        </div>
+                        <p>Чесночные гренки, крылья BBQ, картофель по-деревенски, начос, сырные палочки и наггетсы</p>
+                        <span class="weight">450 г</span>
+                    </div>
+                </article>
+
+                <article class="menu-item" data-category="snacks">
+                    <div class="menu-item-image snack-image-2"></div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Крылья BBQ</h3>
+                            <span class="price">440 ₽</span>
+                        </div>
+                        <p>Куриные крылья собственного приготовления, свежей обжарки (6 шт.)</p>
+                        <span class="weight">250 г</span>
+                    </div>
+                </article>
+
+                <article class="menu-item" data-category="snacks">
+                    <div class="menu-item-image snack-image-3"></div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Арахис солёный</h3>
+                            <span class="price">160 ₽</span>
+                        </div>
+                        <p>Пикантный жареный арахис — отличное дополнение к пенному напитку</p>
+                        <span class="weight">80 г</span>
+                    </div>
+                </article>
+
+                <!-- Sandwiches -->
+                <article class="menu-item" data-category="snacks">
+                    <div class="menu-item-image sandwich-image-1"></div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Сэндвич с ветчиной</h3>
+                            <span class="price">460 ₽</span>
+                        </div>
+                        <p>Сытный сэндвич с ветчиной, сыром, картошкой фри, сырным соусом и кетчупом</p>
+                        <span class="weight">350 г</span>
+                    </div>
+                </article>
+
+                <article class="menu-item" data-category="snacks">
+                    <div class="menu-item-image sandwich-image-2"></div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Сэндвич с цыплёнком</h3>
+                            <span class="price">460 ₽</span>
+                        </div>
+                        <p>Нежное филе цыплёнка с овощами, картофелем фри и фирменным соусом</p>
+                        <span class="weight">350 г</span>
+                    </div>
+                </article>
+
+                <!-- Seafood -->
+                <article class="menu-item" data-category="seafood">
+                    <div class="menu-item-image seafood-image-1">
+                        <span class="menu-badge">Деликатес</span>
+                    </div>
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Тигровые креветки</h3>
+                            <span class="price">790 ₽</span>
+                        </div>
+                        <p>Креветки обжаренные до золотистой корочки с соусом пармезан и сладкий чили</p>
+                        <span class="weight">200 г</span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Атмосфера</span>
+                <h2 class="section-title">Галерея</h2>
+                <p class="section-subtitle">Загляните в наше уютное пространство</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item large">
+                    <div class="gallery-image interior-1"></div>
+                    <div class="gallery-overlay">
+                        <span>Интерьер кафе</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-image food-1"></div>
+                    <div class="gallery-overlay">
+                        <span>Наши блюда</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-image interior-2"></div>
+                    <div class="gallery-overlay">
+                        <span>Вид на море</span>
+                    </div>
+                </div>
+                <div class="gallery-item tall">
+                    <div class="gallery-image food-2"></div>
+                    <div class="gallery-overlay">
+                        <span>Фирменные бургеры</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-image interior-3"></div>
+                    <div class="gallery-overlay">
+                        <span>Барная стойка</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-image food-3"></div>
+                    <div class="gallery-overlay">
+                        <span>Салаты</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacts Section -->
+    <section class="contacts" id="contacts">
+        <div class="container">
+            <div class="contacts-grid">
+                <div class="contacts-info">
+                    <span class="section-label">Найдите нас</span>
+                    <h2 class="section-title">Контакты</h2>
+                    <div class="contact-cards">
+                        <div class="contact-card">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+                                </svg>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Адрес</h4>
+                                <p>Краснодарский край, Новороссийск,<br>набережная Адмирала Серебрякова, 53А</p>
+                            </div>
+                        </div>
+                        <div class="contact-card">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+                                </svg>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Телефон</h4>
+                                <a href="tel:+79298260808">+7 (929) 826-08-08</a>
+                            </div>
+                        </div>
+                        <div class="contact-card">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67z"/>
+                                </svg>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Режим работы</h4>
+                                <p>Ежедневно: 10:00 — 23:00</p>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="https://yandex.ru/maps/-/CDaYuGqh" target="_blank" class="btn btn-primary map-btn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/>
+                        </svg>
+                        Построить маршрут
+                    </a>
+                </div>
+                <div class="contacts-map">
+                    <iframe 
+                        src="https://yandex.ru/map-widget/v1/?um=constructor%3A8f5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e5e&amp;source=constructor&amp;ll=37.793428%2C44.714778&amp;z=17&amp;pt=37.793428%2C44.714778%2Cpm2rdm"
+                        width="100%" 
+                        height="100%" 
+                        frameborder="0"
+                        title="Карта"
+                    ></iframe>
+                    <div class="map-placeholder">
+                        <div class="map-pin">📍</div>
+                        <p>набережная Адмирала Серебрякова, 53А</p>
+                        <span>Новороссийск</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <span class="logo-text">FRIDA</span>
+                        <span class="logo-sub">BURGER</span>
+                    </a>
+                    <p>Искусство вкуса на набережной Новороссийска</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Навигация</h4>
+                    <ul>
+                        <li><a href="#about">О нас</a></li>
+                        <li><a href="#menu">Меню</a></li>
+                        <li><a href="#gallery">Галерея</a></li>
+                        <li><a href="#contacts">Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Контакты</h4>
+                    <a href="tel:+79298260808" class="footer-phone">+7 (929) 826-08-08</a>
+                    <p>Новороссийск, набережная<br>Адмирала Серебрякова, 53А</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 Фрида Бургер. Все права защищены.</p>
+                <p>Вдохновлено искусством Фриды Кало 🎨</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
